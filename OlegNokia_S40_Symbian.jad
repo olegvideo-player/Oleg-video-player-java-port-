@@ -1,0 +1,9 @@
+MIDlet-Name: Oleg S40/Symbian
+MIDlet-Version: 2.0.0
+MIDlet-Vendor: Olegonchane
+MIDlet-Icon: /icon.png
+MIDlet-1: Oleg, /icon.png, OlegMIDlet
+MIDlet-Jar-URL: OlegNokia_S40_Symbian.jar
+MIDlet-Jar-Size: 6049
+MicroEdition-Profile: MIDP-2.0
+MicroEdition-Configuration: CLDC-1.1
