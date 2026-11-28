@@ -1,9 +1,10 @@
-MIDlet-Name: Oleg S40/Symbian Touch
-MIDlet-Version: 2.0.1
+MIDlet-Name: Oleg S40/Symbian Touch 2.1
+MIDlet-Version: 2.1.0
 MIDlet-Vendor: Olegonchane
 MIDlet-Icon: /icon.png
-MIDlet-1: Oleg, /icon.png, OlegMIDlet
+MIDlet-1: Oleg 2.1, /icon.png, OlegMIDlet
 MIDlet-Jar-URL: OlegNokia_S40_Symbian.jar
-MIDlet-Jar-Size: 6432
+MIDlet-Jar-Size: 8770
 MicroEdition-Profile: MIDP-2.0
 MicroEdition-Configuration: CLDC-1.1
+ 
